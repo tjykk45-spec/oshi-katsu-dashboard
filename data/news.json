@@ -1,5 +1,47 @@
 [
   {
+    "id": "c92a4f6489aa",
+    "title": "12月31日(水)23:45～TBS「CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027」に出演決定！",
+    "url": "https://www.hinatazaka46.com/s/official/news/detail/M02872",
+    "date": "2026-12-21",
+    "group": "hinatazaka46",
+    "memberId": null,
+    "memberName": null,
+    "source": "news",
+    "summary": "12月31日(水)深夜放送のTBS「CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027」への出演が決定しました。年末の年越しライブをメンバーと一緒に盛り上げましょう。",
+    "bullets": [
+      "TBS「CDTVライブ！ライブ！年越しカウントダウンFes.」出演決定",
+      "放送日時は12月31日(水)23:45から"
+    ],
+    "tags": [
+      "#TV出演",
+      "#ライブ",
+      "#お知らせ"
+    ],
+    "fetchedAt": "2026-12-22T02:31:25.395Z"
+  },
+  {
+    "id": "431a946c731b",
+    "title": "19thシングル『アーカイブ』ジャケット写真を公開！",
+    "url": "https://www.hinatazaka46.com/s/official/news/detail/R00611",
+    "date": "2026-12-21",
+    "group": "hinatazaka46",
+    "memberId": null,
+    "memberName": null,
+    "source": "news",
+    "summary": "待望の19thシングル『アーカイブ』のジャケット写真が公開されました。今作ならではの素敵なビジュアルやアートワークをぜひ公式サイトからチェックしてみてください。",
+    "bullets": [
+      "19thシングル『アーカイブ』のジャケット写真が解禁",
+      "今作ならではのデザインやビジュアルに注目"
+    ],
+    "tags": [
+      "#新曲",
+      "#グッズ",
+      "#お知らせ"
+    ],
+    "fetchedAt": "2026-12-22T02:31:25.395Z"
+  },
+  {
     "id": "45ed04d73678",
     "title": "「乃木坂工事中」の最新話「B級ニュース大賞 2026 前編」をYouTubeにて公開！【乃木坂配信中】",
     "url": "https://www.nogizaka46.com/s/n46/news/detail/102526",
@@ -562,203 +604,5 @@
       "#お知らせ"
     ],
     "fetchedAt": "2026-12-19T00:01:32.113Z"
-  },
-  {
-    "id": "b036e49261a2",
-    "title": "【重要】2026/12/17(木)24:00～ 緊急メンテナンス実施の可能性について",
-    "url": "https://www.hinatazaka46.com/s/official/news/detail/O100331",
-    "date": "2026-12-17",
-    "group": "hinatazaka46",
-    "memberId": null,
-    "memberName": null,
-    "source": "news",
-    "summary": "12月17日24時より、公式アプリやサイトにて緊急メンテナンスが実施される可能性があります。ご利用の際はご注意ください。",
-    "bullets": [
-      "2026年12月17日(木)24:00～実施予定",
-      "システムメンテナンスによる一時的な利用停止の可能性あり"
-    ],
-    "tags": [
-      "#お知らせ"
-    ],
-    "fetchedAt": "2026-12-18T00:05:04.451Z"
-  },
-  {
-    "id": "320cd8018bab",
-    "title": "【詳細のお知らせ】12月19日(土)開催 18thシングル『イチャイチャ虫』発売記念「リアルミート＆グリート」「リアルサイン会」＠京都パルスプラザ",
-    "url": "https://www.hinatazaka46.com/s/official/news/detail/S00368",
-    "date": "2026-12-17",
-    "group": "hinatazaka46",
-    "memberId": null,
-    "memberName": null,
-    "source": "news",
-    "summary": "12月19日に京都パルスプラザで開催される18thシングル発売記念のリアルミート＆グリートとリアルサイン会の詳細が発表されました。参加予定の方は事前に詳細を確認しましょう。",
-    "bullets": [
-      "開催日時は12月19日(土)",
-      "会場は京都パルスプラザ",
-      "18thシングル『イチャイチャ虫』発売記念イベント"
-    ],
-    "tags": [
-      "#握手会",
-      "#サイン会",
-      "#新曲"
-    ],
-    "fetchedAt": "2026-12-18T00:05:04.451Z"
-  },
-  {
-    "id": "b9c24f22bfe0",
-    "title": "乃木坂46×カップスター　新ドラマ「姉といつまでも」最終話「さよならから、はじめよう」が公開！",
-    "url": "https://www.nogizaka46.com/s/n46/news/detail/102502",
-    "date": "2026-12-17",
-    "group": "nogizaka46",
-    "memberId": null,
-    "memberName": null,
-    "source": "news",
-    "summary": "乃木坂46とカップスターによるコラボ新ドラマ「姉といつまでも」の最終話「さよならから、はじめよう」が公開されました。ぜひチェックしてみてください。",
-    "bullets": [
-      "カップスターコラボの新ドラマ企画",
-      "最終話「さよならから、はじめよう」が公開"
-    ],
-    "tags": [
-      "#TV出演",
-      "#お知らせ"
-    ],
-    "fetchedAt": "2026-12-18T00:05:04.451Z"
-  },
-  {
-    "id": "bfd5265cd9e8",
-    "title": "【重要】2026/12/17(木)24:00～ 緊急メンテナンス実施の可能性について",
-    "url": "https://www.nogizaka46.com/s/n46/news/detail/102512",
-    "date": "2026-12-17",
-    "group": "nogizaka46",
-    "memberId": null,
-    "memberName": null,
-    "source": "news",
-    "summary": "12月17日24時より、公式サービスにて緊急メンテナンスが実施される可能性があります。最新情報にご留意ください。",
-    "bullets": [
-      "2026年12月17日(木)24:00～実施の可能性",
-      "利用に制限がかかる場合あり"
-    ],
-    "tags": [
-      "#お知らせ"
-    ],
-    "fetchedAt": "2026-12-18T00:05:04.451Z"
-  },
-  {
-    "id": "2e8c783cdf0f",
-    "title": "日本武道館公演にご来場の皆様へのお願い",
-    "url": "https://www.nogizaka46.com/s/n46/news/detail/102511",
-    "date": "2026-12-17",
-    "group": "nogizaka46",
-    "memberId": null,
-    "memberName": null,
-    "source": "news",
-    "summary": "日本武道館公演に来場するファンへ向けた大切なお願いがアナウンスされました。マニュアルや注意事項を確認して参加しましょう。",
-    "bullets": [
-      "日本武道館公演の来場者向け案内",
-      "安全な運営のための注意事項が含まれています"
-    ],
-    "tags": [
-      "#ライブ",
-      "#お知らせ"
-    ],
-    "fetchedAt": "2026-12-18T00:05:04.451Z"
-  },
-  {
-    "id": "a92d83f60d6e",
-    "title": "その他\n      2026.12.17\n    \n    【重要】2026/12/17(木)24:00～ 緊急メンテナンス実施の可能性について",
-    "url": "https://sakurazaka46.com/s/s46/news/detail/O100110",
-    "date": "2026-12-17",
-    "group": "sakurazaka46",
-    "memberId": null,
-    "memberName": null,
-    "source": "news",
-    "summary": "2026年12月17日の24時より、システムの緊急メンテナンスが実施される可能性があります。ご利用の際はご注意ください。",
-    "bullets": [
-      "緊急メンテナンス実施の可能性あり",
-      "日時：2026/12/17(木) 24:00～"
-    ],
-    "tags": [
-      "#お知らせ"
-    ],
-    "fetchedAt": "2026-12-18T00:05:18.613Z"
-  },
-  {
-    "id": "535491d4bab5",
-    "title": "グッズ\n      2026.12.17\n    \n    櫻坂46 16thシングル『愛MUST BE』発売記念「リアルミート＆グリート・京都会場」オフィシャ",
-    "url": "https://sakurazaka46.com/s/s46/news/detail/G00253",
-    "date": "2026-12-17",
-    "group": "sakurazaka46",
-    "memberId": null,
-    "memberName": null,
-    "source": "news",
-    "summary": "櫻坂46の16thシングル『愛MUST BE』発売を記念した「リアルミート＆グリート・京都会場」の詳細が発表されました。ファン必見のイベント情報をチェックしましょう。",
-    "bullets": [
-      "16thシングル『愛MUST BE』発売記念イベント",
-      "会場：京都"
-    ],
-    "tags": [
-      "#握手会",
-      "#グッズ"
-    ],
-    "fetchedAt": "2026-12-18T00:05:18.613Z"
-  },
-  {
-    "id": "c4c7f3462148",
-    "title": "メディア\n      2026.12.17\n    \n    「blt graph.」vol.117（12月18日(金)発売）に小田倉麗奈が登場！",
-    "url": "https://sakurazaka46.com/s/s46/news/detail/M02256",
-    "date": "2026-12-17",
-    "group": "sakurazaka46",
-    "memberId": null,
-    "memberName": null,
-    "source": "news",
-    "summary": "12月18日発売の「blt graph.」vol.117に小田倉麗奈が登場します。誌面の魅力をぜひお楽しみに！",
-    "bullets": [
-      "雑誌「blt graph.」vol.117に登場",
-      "発売日：12月18日(金)",
-      "登場メンバー：小田倉麗奈"
-    ],
-    "tags": [
-      "#写真集",
-      "#TV出演"
-    ],
-    "fetchedAt": "2026-12-18T00:05:18.613Z"
-  },
-  {
-    "id": "84844337984b",
-    "title": "本日12月17日(木)20:54～日本テレビ「秘密のコナンSHOW極」に小坂菜緒が出演！",
-    "url": "https://www.hinatazaka46.com/s/official/news/detail/M02869",
-    "date": "2026-12-17",
-    "group": "hinatazaka46",
-    "memberId": null,
-    "memberName": null,
-    "source": "news",
-    "summary": "本日12月17日(木)20:54から日本テレビで放送される「秘密のコナンSHOW極」に、日向坂46の小坂菜緒さんが出演します。番組での彼女の活躍やトークをリアルタイムでチェックしましょう！",
-    "bullets": [
-      "12月17日(木)20:54～日本テレビにて放送",
-      "小坂菜緒さんが番組に出演"
-    ],
-    "tags": [
-      "#TV出演"
-    ],
-    "fetchedAt": "2026-12-17T01:40:01.992Z"
-  },
-  {
-    "id": "3f8ad3e25ad0",
-    "title": "イベント\n      2026.12.17\n    \n    櫻坂46「SAKURAZAKA46 Live，AEON CARD with YOU！Vol.6」、",
-    "url": "https://sakurazaka46.com/s/s46/news/detail/E00718",
-    "date": "2026-12-17",
-    "group": "sakurazaka46",
-    "memberId": null,
-    "memberName": null,
-    "source": "news",
-    "summary": "櫻坂46による「SAKURAZAKA46 Live，AEON CARD with YOU！Vol.6」イベントが開催されます。イオンカード会員向けの人気ライブイベントの最新情報となります。",
-    "bullets": [
-      "櫻坂46のスペシャルライブイベントを開催",
-      "AEON CARD with YOU！の第6弾"
-    ],
-    "tags": [
-      "#ライブ"
-    ],
-    "fetchedAt": "2026-12-17T01:40:01.992Z"
   }
 ]
