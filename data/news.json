@@ -1,5 +1,103 @@
 [
   {
+    "id": "3160c1be64ce",
+    "title": "19thシングル『アーカイブ』バックカバーを公開！",
+    "url": "https://www.hinatazaka46.com/s/official/news/detail/R00620",
+    "date": "2026-12-28",
+    "group": "hinatazaka46",
+    "memberId": null,
+    "memberName": null,
+    "source": "news",
+    "summary": "日向坂46の19thシングル『アーカイブ』のバックカバーが新たに公開されました。ファン必見のビジュアルとなっていますので、ぜひチェックしてみてください。",
+    "bullets": [
+      "19thシングル『アーカイブ』のバックカバーが解禁"
+    ],
+    "tags": [
+      "#新曲",
+      "#お知らせ"
+    ],
+    "fetchedAt": "2026-12-29T03:21:29.721Z"
+  },
+  {
+    "id": "b3659037e977",
+    "title": "「乃木坂配信中」にて「【#ベストバイ2026】賀喜遥香・田村真佑・弓木奈於が今年ガチで買って良かったモノをご紹介！」を公開！",
+    "url": "https://www.nogizaka46.com/s/n46/news/detail/102549",
+    "date": "2026-12-28",
+    "group": "nogizaka46",
+    "memberId": null,
+    "memberName": null,
+    "source": "news",
+    "summary": "YouTubeチャンネル「乃木坂配信中」にて、賀喜遥香、田村真佑、弓木奈於が今年ガチで買って良かったモノを紹介する動画が公開されました。",
+    "bullets": [
+      "ベストバイ2026企画の動画が公開",
+      "賀喜遥香、田村真佑、弓木奈於が出演"
+    ],
+    "tags": [
+      "#SNS更新",
+      "#お知らせ"
+    ],
+    "fetchedAt": "2026-12-29T03:21:29.721Z"
+  },
+  {
+    "id": "67bf470fc1fe",
+    "title": "メディア\n      2026.12.28\n    \n    「櫻坂チャンネル」にて「【同期旅】同期と1泊2日のお泊り！松田らしく笑ってばかりの2日間！【DAY",
+    "url": "https://sakurazaka46.com/s/s46/news/detail/M02278",
+    "date": "2026-12-28",
+    "group": "sakurazaka46",
+    "memberId": null,
+    "memberName": null,
+    "source": "news",
+    "summary": "「櫻坂チャンネル」にて松田の同期旅を描いた1泊2日のお泊り動画が公開されました。笑いにあふれた仲の良い同期の様子をお楽しみいただけます。",
+    "bullets": [
+      "櫻坂チャンネルで同期旅動画を公開",
+      "松田の1泊2日のお泊りの様子をお届け"
+    ],
+    "tags": [
+      "#SNS更新"
+    ],
+    "fetchedAt": "2026-12-29T03:21:29.721Z"
+  },
+  {
+    "id": "dc80bbb42c9c",
+    "title": "メディア\n      2026.12.28\n    \n    12月29日(火)24:10～フジテレビ「世界で一番怖い答え」に小島凪紗が出演！",
+    "url": "https://sakurazaka46.com/s/s46/news/detail/M02273",
+    "date": "2026-12-28",
+    "group": "sakurazaka46",
+    "memberId": null,
+    "memberName": null,
+    "source": "news",
+    "summary": "12月29日24:10から放送のフジテレビ「世界で一番怖い答え」に小島凪紗さんが出演します。ぜひリアルタイムでご覧ください。",
+    "bullets": [
+      "フジテレビ「世界で一番怖い答え」に小島凪紗が出演",
+      "放送日時は12月29日(火)24:10から"
+    ],
+    "tags": [
+      "#TV出演",
+      "#お知らせ"
+    ],
+    "fetchedAt": "2026-12-29T03:21:29.721Z"
+  },
+  {
+    "id": "d31d7693e266",
+    "title": "イベント\n      2026.12.28\n    \n    櫻坂46 「田村保乃 卒業コンサート」、イオンカード(櫻坂46)・イオン銀行キャッシュ+デビット会",
+    "url": "https://sakurazaka46.com/s/s46/news/detail/E00721",
+    "date": "2026-12-28",
+    "group": "sakurazaka46",
+    "memberId": null,
+    "memberName": null,
+    "source": "news",
+    "summary": "櫻坂46「田村保乃 卒業コンサート」に関するイオンカードおよびイオン銀行キャッシュ+デビットの会員向け受付のお知らせです。",
+    "bullets": [
+      "田村保乃 卒業コンサートのチケット情報",
+      "イオンカード等会員向けのご案内"
+    ],
+    "tags": [
+      "#チケット",
+      "#卒業"
+    ],
+    "fetchedAt": "2026-12-29T03:21:29.721Z"
+  },
+  {
     "id": "a0805e764679",
     "title": "「乃木坂工事中」の最新話「B級ニュース大賞 2026 後編」をYouTubeにて公開！【乃木坂配信中】",
     "url": "https://www.nogizaka46.com/s/n46/news/detail/102548",
@@ -459,143 +557,5 @@
       "#お知らせ"
     ],
     "fetchedAt": "2026-12-26T00:47:08.533Z"
-  },
-  {
-    "id": "14dc816ae82a",
-    "title": "12月24日(木)Leminoプレミアムにて生配信「乃木坂工事延長中 クリスマスイブだよ！歌って笑って全員集合SP」小津玲奈、鈴木佑捺 欠席のお知らせ",
-    "url": "https://www.nogizaka46.com/s/n46/news/detail/102536",
-    "date": "2026-12-24",
-    "group": "nogizaka46",
-    "memberId": null,
-    "memberName": null,
-    "source": "news",
-    "summary": "12月24日配信のLeminoプレミアム「乃木坂工事延長中 クリスマスイブだよ！歌って笑って全員集合SP」に関して、小津玲奈と鈴木佑捺の2名が欠席することが発表されました。",
-    "bullets": [
-      "Leminoプレミアムにて生配信されるクリスマスイブSP番組",
-      "小津玲奈、鈴木佑捺の2名が欠席"
-    ],
-    "tags": [
-      "#TV出演",
-      "#お知らせ"
-    ],
-    "fetchedAt": "2026-12-25T00:59:32.924Z"
-  },
-  {
-    "id": "ea42a1ef762c",
-    "title": "19thシングル『アーカイブ』リリース記念・LINE MUSICプレゼントキャンペーン実施決定！",
-    "url": "https://www.hinatazaka46.com/s/official/news/detail/R00617",
-    "date": "2026-12-24",
-    "group": "hinatazaka46",
-    "memberId": null,
-    "memberName": null,
-    "source": "news",
-    "summary": "19thシングル『アーカイブ』のリリースを記念して、LINE MUSICプレゼントキャンペーンの実施が決定しました。ファン必見の特典が用意されています。",
-    "bullets": [
-      "19thシングル『アーカイブ』リリース記念",
-      "LINE MUSICプレゼントキャンペーンの実施が決定"
-    ],
-    "tags": [
-      "#新曲",
-      "#お知らせ"
-    ],
-    "fetchedAt": "2026-12-25T00:59:32.924Z"
-  },
-  {
-    "id": "3ed0aace115a",
-    "title": "19thシングル『アーカイブ』表題曲の先行配信が決定！",
-    "url": "https://www.hinatazaka46.com/s/official/news/detail/R00616",
-    "date": "2026-12-24",
-    "group": "hinatazaka46",
-    "memberId": null,
-    "memberName": null,
-    "source": "news",
-    "summary": "19thシングル『アーカイブ』の表題曲の先行配信が決定しました。CDリリースに先駆けて楽曲を楽しむことができます。",
-    "bullets": [
-      "19thシングル『アーカイブ』表題曲",
-      "楽曲の先行配信が決定"
-    ],
-    "tags": [
-      "#新曲",
-      "#お知らせ"
-    ],
-    "fetchedAt": "2026-12-25T00:59:32.924Z"
-  },
-  {
-    "id": "939944ba96e0",
-    "title": "1月2日(土)0:00～日向坂46 OFFICIAL YouTube CHANNELにて19thシングル『アーカイブ』MUSIC VIDEOのプレミア公開決定！",
-    "url": "https://www.hinatazaka46.com/s/official/news/detail/R00615",
-    "date": "2026-12-24",
-    "group": "hinatazaka46",
-    "memberId": null,
-    "memberName": null,
-    "source": "news",
-    "summary": "1月2日(土)0:00より、日向坂46公式YouTubeチャンネルにて19thシングル『アーカイブ』のミュージックビデオがプレミア公開されることが決定しました。",
-    "bullets": [
-      "1月2日(土)0:00にYouTubeにてプレミア公開",
-      "19thシングル『アーカイブ』のMUSIC VIDEO"
-    ],
-    "tags": [
-      "#新曲",
-      "#MV"
-    ],
-    "fetchedAt": "2026-12-25T00:59:32.924Z"
-  },
-  {
-    "id": "36c1aefeb222",
-    "title": "「8回目のひな誕祭」開催決定！",
-    "url": "https://www.hinatazaka46.com/s/official/news/detail/E00944",
-    "date": "2026-12-24",
-    "group": "hinatazaka46",
-    "memberId": null,
-    "memberName": null,
-    "source": "news",
-    "summary": "日向坂46の大型ライブ「8回目のひな誕祭」の開催が決定しました。記念すべきライブの詳細は今後の発表をチェックしましょう。",
-    "bullets": [
-      "「8回目のひな誕祭」開催決定"
-    ],
-    "tags": [
-      "#ライブ",
-      "#お知らせ"
-    ],
-    "fetchedAt": "2026-12-25T00:59:32.924Z"
-  },
-  {
-    "id": "e71be637baa7",
-    "title": "その他\n      2026.12.24\n    \n    【櫻坂46メッセージ】「Thanks 2026 / Hello 2027 レターキャンペーン」の実施",
-    "url": "https://sakurazaka46.com/s/s46/news/detail/O100112",
-    "date": "2026-12-24",
-    "group": "sakurazaka46",
-    "memberId": null,
-    "memberName": null,
-    "source": "news",
-    "summary": "櫻坂46公式メッセージアプリにて「Thanks 2026 / Hello 2027 レターキャンペーン」の実施が決定しました。年末年始に推しメンへレターを送る絶好の機会です。",
-    "bullets": [
-      "櫻坂46メッセージアプリでキャンペーン実施",
-      "2026年の感謝と2027年の挨拶を伝えよう"
-    ],
-    "tags": [
-      "#お知らせ",
-      "#SNS更新"
-    ],
-    "fetchedAt": "2026-12-25T00:59:49.749Z"
-  },
-  {
-    "id": "246d6c9109a3",
-    "title": "メディア\n      2026.12.24\n    \n    「B.L.T.」2月号（12月25日(金)発売）に山川宇衣が登場！",
-    "url": "https://sakurazaka46.com/s/s46/news/detail/M02263",
-    "date": "2026-12-24",
-    "group": "sakurazaka46",
-    "memberId": null,
-    "memberName": null,
-    "source": "news",
-    "summary": "12月25日金曜日発売の「B.L.T.」2月号に山川宇衣が登場します。ファン必見の誌面カットやインタビュー情報をぜひチェックしてみてください。",
-    "bullets": [
-      "「B.L.T.」2月号は12月25日発売",
-      "山川宇衣が誌面に登場"
-    ],
-    "tags": [
-      "#TV出演"
-    ],
-    "fetchedAt": "2026-12-25T00:59:49.749Z"
   }
 ]
