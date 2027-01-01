@@ -1,5 +1,63 @@
 [
   {
+    "id": "c54e634b3a28",
+    "title": "2027",
+    "url": "https://sakurazaka46.com/s/s46/diary/detail/72412",
+    "date": "2027-01-01",
+    "group": "sakurazaka46",
+    "memberId": "murai-yu",
+    "memberName": "村井優",
+    "source": "blog",
+    "summary": "村井優さんが新年を迎えた心境や意気込みを公式ブログにて綴りました。ファン必見の内容となっています。",
+    "bullets": [
+      "新年の挨拶と近況の報告",
+      "これからの活動に向けた意気込み"
+    ],
+    "tags": [
+      "#ブログ更新"
+    ],
+    "fetchedAt": "2027-01-01T01:45:19.634Z"
+  },
+  {
+    "id": "ca9e69fdc4f9",
+    "title": "過ぎる時間は待ってはくれない、去り行く想いを閉じ込めておきたい2026。",
+    "url": "https://www.hinatazaka46.com/s/official/diary/detail/72424",
+    "date": "2026-12-31",
+    "group": "hinatazaka46",
+    "memberId": "kosaka-nao",
+    "memberName": "小坂菜緒",
+    "source": "blog",
+    "summary": "小坂菜緒さんが2026年を振り返るブログを更新しました。1年の思い出やファンへの感謝が語られています。",
+    "bullets": [
+      "2026年の振り返りと思い出",
+      "ファンへの感謝のメッセージ"
+    ],
+    "tags": [
+      "#ブログ更新"
+    ],
+    "fetchedAt": "2027-01-01T01:45:19.634Z"
+  },
+  {
+    "id": "ab7196512ae7",
+    "title": "【のぎ動画】乃木坂あそぶだけ #88 “こたつであそぼう！2026” 配信開始！",
+    "url": "https://www.nogizaka46.com/s/n46/news/detail/102552",
+    "date": "2026-12-31",
+    "group": "nogizaka46",
+    "memberId": null,
+    "memberName": null,
+    "source": "news",
+    "summary": "「のぎ動画」にて、乃木坂46のメンバーがこたつで楽しく遊ぶ姿をお届けする「乃木坂あそぶだけ #88」の配信が開始されました。",
+    "bullets": [
+      "のぎ動画「乃木坂あそぶだけ #88」の配信スタート",
+      "こたつで遊ぶメンバーの様子を収録"
+    ],
+    "tags": [
+      "#お知らせ",
+      "#TV出演"
+    ],
+    "fetchedAt": "2027-01-01T01:45:19.634Z"
+  },
+  {
     "id": "20030793e80d",
     "title": "作品『永遠』の切り抜きショート紹介動画みたいな人生",
     "url": "https://www.nogizaka46.com/s/n46/diary/detail/105130",
@@ -326,67 +384,6 @@
     "bullets": [
       "「乃木坂工事中」の次回予告が発表",
       "番組の最新情報を公式ニュースで確認"
-    ],
-    "tags": [
-      "#TV出演",
-      "#お知らせ"
-    ],
-    "fetchedAt": "2026-12-28T00:27:52.394Z"
-  },
-  {
-    "id": "2606199218f7",
-    "title": "「大感謝祭2026」配信チケットをご購入いただいた皆さまへのプレゼント企画に関するご案内",
-    "url": "https://www.nogizaka46.com/s/n46/news/detail/102547",
-    "date": "2026-12-27",
-    "group": "nogizaka46",
-    "memberId": null,
-    "memberName": null,
-    "source": "news",
-    "summary": "「大感謝祭2026」の配信チケットをご購入いただいた方を対象とした、特別なプレゼント企画に関する詳細なご案内が発表されました。チケット購入者は必ずチェックしましょう。",
-    "bullets": [
-      "「大感謝祭2026」配信チケット購入者向け企画",
-      "プレゼントの詳細や参加方法をご案内"
-    ],
-    "tags": [
-      "#チケット",
-      "#お知らせ"
-    ],
-    "fetchedAt": "2026-12-28T00:27:52.394Z"
-  },
-  {
-    "id": "453632192859",
-    "title": "「15th YEAR BIRTHDAY LIVE at ARIAKE ARENA」の「のぎ動画プレミアムシート先行」「モバイル会員先行」の受付スタート！",
-    "url": "https://www.nogizaka46.com/s/n46/news/detail/102537",
-    "date": "2026-12-27",
-    "group": "nogizaka46",
-    "memberId": null,
-    "memberName": null,
-    "source": "news",
-    "summary": "「15th YEAR BIRTHDAY LIVE at ARIAKE ARENA」の「のぎ動画プレミアムシート先行」および「モバイル会員先行」のチケット受付がスタートしました。",
-    "bullets": [
-      "15周年記念ライブのチケット先行受付開始",
-      "のぎ動画プレミアムシート先行とモバイル会員先行を実施"
-    ],
-    "tags": [
-      "#チケット",
-      "#ライブ",
-      "#お知らせ"
-    ],
-    "fetchedAt": "2026-12-28T00:27:52.394Z"
-  },
-  {
-    "id": "440e67950747",
-    "title": "メディア\n      2026.12.27\n    \n    「TopYellNEO2026~2027」（12月28日(月)発売）の表紙・巻頭に小田倉麗奈が、中",
-    "url": "https://sakurazaka46.com/s/s46/news/detail/M02257",
-    "date": "2026-12-27",
-    "group": "sakurazaka46",
-    "memberId": null,
-    "memberName": null,
-    "source": "news",
-    "summary": "雑誌「TopYellNEO2026~2027」の表紙・巻頭に小田倉麗奈が登場します。12月28日発売の誌面や特集内容をぜひチェックしてみてください。",
-    "bullets": [
-      "雑誌「TopYellNEO2026~2027」の表紙・巻頭に登場",
-      "小田倉麗奈の魅力をたっぷり掲載"
     ],
     "tags": [
       "#TV出演",
